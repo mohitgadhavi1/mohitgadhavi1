@@ -4,16 +4,16 @@
 
 ### 🔥 Contribution Streak
 <!-- STREAK_START -->
-**Current Streak:** 2 days  
+**Current Streak:** 3 days  
 **Longest Streak:** 23 days  
-**Total Active Days:** 416 days
+**Total Active Days:** 409 days
 <!-- STREAK_END -->
 
 ### 📅 Year-wise Activity
 <!-- YEARLY_START -->
 | Year | Active Days | Contributions |
 |------|-------------|---------------|
-| 2026 | 155 | 581 |
+| 2026 | 148 | 581 |
 | 2025 | 142 | 300 |
 | 2024 | 49 | 81 |
 | 2023 | 48 | 160 |
@@ -24,22 +24,22 @@
 ### 💻 Languages Used
 <!-- LANGUAGES_START -->
 ```
-TypeScript   █████████████████░░░  82.9%
-Go           █░░░░░░░░░░░░░░░░░░░   5.4%
+TypeScript   █████████████████░░░  83.1%
+Go           █░░░░░░░░░░░░░░░░░░░   5.3%
 JavaScript   █░░░░░░░░░░░░░░░░░░░   4.2%
 HTML         █░░░░░░░░░░░░░░░░░░░   4.1%
 Dart         ░░░░░░░░░░░░░░░░░░░░   1.2%
 PHP          ░░░░░░░░░░░░░░░░░░░░   0.7%
 CSS          ░░░░░░░░░░░░░░░░░░░░   0.6%
 Shell        ░░░░░░░░░░░░░░░░░░░░   0.3%
-Python       ░░░░░░░░░░░░░░░░░░░░   0.3%
+Python       ░░░░░░░░░░░░░░░░░░░░   0.2%
 C++          ░░░░░░░░░░░░░░░░░░░░   0.1%
 ```
 <!-- LANGUAGES_END -->
 
 ---
 
-*Last Updated: Thu, 17 Dec 2026 03:37:40 GMT*
+*Last Updated: Fri, 18 Dec 2026 02:51:36 GMT*
 <!-- LAST_UPDATE -->
 
 ---
